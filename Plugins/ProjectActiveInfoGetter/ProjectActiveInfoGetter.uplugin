@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "ProjectActiveInfoGetter",
+	"Description": "Blueprint Getters for Project's current \"About, Publisher, Legal etc\" info getter.",
+	"Category": "Other",
+	"CreatedBy": "Elmarath",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ProjectActiveInfoGetter",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

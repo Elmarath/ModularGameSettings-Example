@@ -7,7 +7,7 @@ A finished settings menu built with the **Modular Game Settings** plugin, on a s
 ## You need
 
 - **Unreal Engine 5.9**
-- **Modular Game Settings** from [Fab](https://www.fab.com/sellers/Elmarath), installed into your engine. The plugin is **not** part of this repository.
+- **Modular Game Settings** from [Fab](https://www.fab.com/listings/0a8b270e-c1b2-4c6a-8b5b-03953425086d), installed into your engine. The plugin is **not** part of this repository.
 
 You do not need Visual Studio or any C++ tools on Windows. The project ships with the compiled files it needs. On Mac and Linux, Unreal asks to build them once, which needs Xcode or your compiler toolchain.
 
